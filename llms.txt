@@ -1,0 +1,40 @@
+# CAPS LAB — Computational & AI Political Science Lab Prague
+
+> Research lab at the Institute of Political Studies, Faculty of Social Sciences, Charles University, Prague (Czechia). We study political text at scale: text-as-data, natural language processing and large language models (LLMs) for empirical political science across international relations, comparative and party politics, EU studies, and computational political methodology.
+
+- Parent institutions: Institute of Political Studies (https://ips.fsv.cuni.cz), Faculty of Social Sciences (https://fsv.cuni.cz), Charles University (https://cuni.cz)
+- GitHub: https://github.com/caps-lab-prague
+- Hugging Face: https://huggingface.co/caps-lab-prague
+- LinkedIn: https://www.linkedin.com/company/caps-lab-prague
+
+## Sections
+- [Research](research.html): substantive research fields (International Relations, Comparative & Party Politics, EU Studies, Computational Political Methodology) and lab approach
+- [Publications](publications.html): featured publications
+- [All publications](publications-all.html): the full list, with BibTeX, CSV and CSL JSON downloads
+- [Projects](projects.html): research projects under the lab's umbrella
+- [Data & tools](data.html): open datasets and tools
+- [Teaching](teaching.html): quantitative and computational methods courses at Charles University
+- [Team](team.html): core team and affiliates
+- [News](news/index.html): lab news, grants, events and data releases
+
+## Projects
+- DISSOFT: Disruptive Actions and State Soft Power: Evidence from Global News–Large Language Models Analysis. How major powers' disruptive actions shape their soft power in public debates worldwide, analysed with global news and LLMs. Led by Michal Parízek. Funding: Czech Science Foundation · 2027–2029.
+- [UniBridge-AI](https://science.fsv.cuni.cz/projekt/unibridge-ai-connecting-disciplines-to-strengthen-ai-data-skills-and-misinformation-resilience/): Connecting disciplines for AI, data skills and misinformation resilience. Interdisciplinary AI literacy for university students and teachers. Participation of Jakub Stauber. Funding: European Commission · Erasmus+ KA2 · 2026–2028.
+- [GLOWIN](https://glowin.cuni.cz): Global Flows of Political Information. A world map of how political news travels across countries, from millions of articles in over 60 languages. A foundation for much of the lab's work. Led by Michal Parízek. Funding: Charles University PRIMUS · 2021–2024.
+- Moving Away from Social Democracy?: Moving Away from Social Democracy? (In)congruence as a Factor Explaining the Electoral Behavior of Left-Wing Traditionalist Voters in Central and Eastern Europe. How ideological (in)congruence shapes the electoral behaviour of left-wing traditionalist voters in Central and Eastern Europe. PI: Jan Vondráček; Co-I: Štěpán Jabůrek. Funding: Charles University Grant Agency (GA UK) · 2026–2028.
+- (In)visible Arab Spring 2.0?: (In)visible Arab Spring 2.0? The new wave of contentious politics in the Middle East. How the new wave of contentious politics in the Middle East is covered and made visible. Led by Tereza Plíštilová. Funding: Charles University Grant Agency (GA UK) · 2022–2024.
+- [Learning Empire](https://learning-empire.com/): Autonomy, Dependence, and China's Emerging Imperial Practices. CAPS LAB's Michal Parízek takes part in this research unit on China's changing role in the global order. Funding: Mercator Fellowship by the German Research Foundation (DFG) · 2026–2029.
+
+## Publications
+- Štěpán Jabůrek, Adam Černý, Christian Rauh, Jan Schwalbach (2026). Machine-translated ParlSpeech V2 dataset: Full-text corpora of 3.5 million parliamentary speeches from seven countries translated into English. Harvard Dataverse. https://doi.org/10.7910/DVN/FNJCSB
+- Jakub Tesař, Michal Parízek (2025). Carbon Neutrality in Media Worldwide: A Transformation of the Climate Change Regime? SocArXiv. https://osf.io/preprints/socarxiv/nmu97_v1
+- Michal Parízek (2025). Less in the West: The Tangibility of International Organizations and Their Media Visibility around the World. The Review of International Organizations · 20 (4). https://doi.org/10.1007/s11558-024-09551-6
+- Christian Rauh, Michal Parízek (2024). Converging on Europe? The European Union in Mediatised Debates during the COVID-19 and Ukraine Shocks. Journal of European Public Policy · 31 (10). https://doi.org/10.1080/13501763.2024.2344849
+- Michal Parízek, Jakub Stauber (2024). The Global Media Visibility of States Dataset V1. OSF. https://doi.org/10.17605/OSF.IO/2X9R3
+- Michal Parízek (2023). Worldwide Media Visibility of NATO, the European Union, and the United Nations in Connection to the Russia-Ukraine War. Czech Journal of International Relations · 58 (1). https://doi.org/10.32422/mv-cjir.60
+- Michal Parízek (2023). The West and Central and Eastern Europe Need to Go South: Emerging Global Blocks and the Russia-Ukraine War. Peace Research Center Prague · Policy Brief 019.
+
+## Machine-readable data
+- [All publications, BibTeX](exports/publications.bib)
+- [All publications, CSL JSON](exports/publications.json)
+- [All publications, CSV](exports/publications.csv)

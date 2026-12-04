@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "news/posts/2026-12-launching-caps-lab/index.html",
+    "href": "news/posts/2026-12-launching-caps-lab/index.html",
+    "title": "Launching CAPS LAB Prague",
+    "section": "",
+    "text": "Welcome to the Computational & AI Political Science Lab Prague at the Institute of Political Studies, Faculty of Social Sciences, Charles University.\nLanguage models and AI are changing how political scientists measure text: political communication, discourse, attention paid to topics, frames and narratives. CAPS LAB brings scholars together around four domains of primary and applied research:\n\nCorpora. Creation of novel corpora on major political agendas.\nSurveys. Use of LLMs and AI to open new avenues of survey research.\nAnalysis. Ever deeper understanding of political text (and image, video) at scale, with state-of-the-art tools.\nOpen science. Wherever possible, we contribute to the common endeavour with open data, codes, and texts."
+  },
+  {
+    "objectID": "news/posts/2026-11-comptext-2027/index.html",
+    "href": "news/posts/2026-11-comptext-2027/index.html",
+    "title": "Call for Papers: COMPTEXT 2027 in Prague",
+    "section": "",
+    "text": "The 9th annual COMPTEXT conference on text-, image- and video-as-data will take place in Prague on 27–29 May 2027 (with pre-conference workshops on 27 May) at the Faculty of Social Sciences, Charles University.\nThe conference is hosted by the Institute of Political Studies, with CAPS LAB members serving on the local organising committee. COMPTEXT brings together political scientists, communication scholars, sociologists and computer scientists working on computational text and multimodal analysis across the social sciences.\nMore details and updates are posted on the COMPTEXT 2027 conference website."
+  },
+  {
+    "objectID": "news/posts/2026-10-parlspeech-v2-translated/index.html",
+    "href": "news/posts/2026-10-parlspeech-v2-translated/index.html",
+    "title": "Machine-translated ParlSpeech V2 dataset released",
+    "section": "",
+    "text": "The Machine-translated ParlSpeech V2 dataset is now openly available on Harvard Dataverse.\nCompiled by Štěpán Jabůrek, Adam Černý, Christian Rauh, and Jan Schwalbach, the release provides full-text English machine translations of 3.5 million parliamentary speeches across seven countries, building on the ParlSpeech V2 corpora.\nMaking these parliamentary debates available in a shared language lowers the barrier to cross-national comparative research on party competition, issue salience, political ideology, and multilingual LLM validation.\n\nAccess the dataset: doi:10.7910/DVN/FNJCSB"
+  },
+  {
+    "objectID": "news/posts/2026-11-dissoft-grant/index.html",
+    "href": "news/posts/2026-11-dissoft-grant/index.html",
+    "title": "Czech Science Foundation grant for DISSOFT",
+    "section": "",
+    "text": "The Czech Science Foundation has granted funding for a three-year project led by Michal Parízek on Disruptive Actions and State Soft Power: Evidence from Global News–Large Language Models Analysis (DISSOFT).\nMajor powers regularly use their leverage to extract concessions from others, disrupting the international order — from Russia’s invasion of Ukraine to US tariffs. Such actions may reshape how a state’s soft power is perceived by publics worldwide, yet we still know little about whether that happens, in which countries, under what conditions and for how long.\nDISSOFT investigates this question at scale by examining how states and their disruptive actions are covered in public debates across the globe, placing large-scale news corpora, LLMs and AI at the centre of the empirical strategy.\nThe project brings together DISSOFT’s Michal Parízek, Jakub Stauber, Tereza Plíštilová and Štěpán Jabůrek, at the Institute of Political Studies, Faculty of Social Sciences, Charles University."
+  }
+]

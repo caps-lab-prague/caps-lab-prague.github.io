@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>CAPS LAB</title>
+<link>https://caps-lab-prague.github.io/news/</link>
+<atom:link href="https://caps-lab-prague.github.io/news/index.xml" rel="self" type="application/rss+xml"/>
+<description>Lab news, grants, events and data releases.</description>
+<image>
+<url>https://caps-lab-prague.github.io/assets/social/caps_social_1280x640.png</url>
+<title>CAPS LAB</title>
+<link>https://caps-lab-prague.github.io/news/</link>
+<height>72</height>
+<width>144</width>
+</image>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Mon, 30 Nov 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>Launching CAPS LAB Prague</title>
+  <dc:creator>CAPS LAB</dc:creator>
+  <link>https://caps-lab-prague.github.io/news/posts/2026-12-launching-caps-lab/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Welcome to the Computational &amp; AI Political Science Lab Prague at the Institute of Political Studies, Faculty of Social Sciences, Charles University.</p>
+<p>Language models and AI are changing how political scientists measure text: political communication, discourse, attention paid to topics, frames and narratives. CAPS LAB brings scholars together around four domains of primary and applied research:</p>
+<ul>
+<li><strong>Corpora.</strong> Creation of novel corpora on major political agendas.</li>
+<li><strong>Surveys.</strong> Use of LLMs and AI to open new avenues of survey research.</li>
+<li><strong>Analysis.</strong> Ever deeper understanding of political text (and image, video) at scale, with state-of-the-art tools.</li>
+<li><strong>Open science.</strong> Wherever possible, we contribute to the common endeavour with open data, codes, and texts.</li>
+</ul>
+
+
+
+ ]]></description>
+  <category>Lab news</category>
+  <guid>https://caps-lab-prague.github.io/news/posts/2026-12-launching-caps-lab/</guid>
+  <pubDate>Mon, 30 Nov 2026 23:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Czech Science Foundation grant for DISSOFT</title>
+  <dc:creator>Michal Parízek</dc:creator>
+  <link>https://caps-lab-prague.github.io/news/posts/2026-11-dissoft-grant/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>The Czech Science Foundation has granted funding for a three-year project led by Michal Parízek on <strong>Disruptive Actions and State Soft Power: Evidence from Global News–Large Language Models Analysis (DISSOFT)</strong>.</p>
+<p>Major powers regularly use their leverage to extract concessions from others, disrupting the international order — from Russia’s invasion of Ukraine to US tariffs. Such actions may reshape how a state’s soft power is perceived by publics worldwide, yet we still know little about whether that happens, in which countries, under what conditions and for how long.</p>
+<p>DISSOFT investigates this question at scale by examining how states and their disruptive actions are covered in public debates across the globe, placing large-scale news corpora, LLMs and AI at the centre of the empirical strategy.</p>
+<p>The project brings together DISSOFT’s <strong>Michal Parízek</strong>, <strong>Jakub Stauber</strong>, <strong>Tereza Plíštilová</strong> and <strong>Štěpán Jabůrek</strong>, at the Institute of Political Studies, Faculty of Social Sciences, Charles University.</p>
+
+
+
+ ]]></description>
+  <category>Grants</category>
+  <category>International Relations</category>
+  <guid>https://caps-lab-prague.github.io/news/posts/2026-11-dissoft-grant/</guid>
+  <pubDate>Wed, 25 Nov 2026 23:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Call for Papers: COMPTEXT 2027 in Prague</title>
+  <dc:creator>CAPS LAB</dc:creator>
+  <link>https://caps-lab-prague.github.io/news/posts/2026-11-comptext-2027/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>The 9th annual <strong>COMPTEXT conference</strong> on text-, image- and video-as-data will take place in Prague on <strong>27–29 May 2027</strong> (with pre-conference workshops on 27 May) at the Faculty of Social Sciences, Charles University.</p>
+<p>The conference is hosted by the Institute of Political Studies, with CAPS LAB members serving on the local organising committee. COMPTEXT brings together political scientists, communication scholars, sociologists and computer scientists working on computational text and multimodal analysis across the social sciences.</p>
+<p>More details and updates are posted on the <a href="https://www.comptextconference.org/9th-annual-conference-2027/">COMPTEXT 2027 conference website</a>.</p>
+
+
+
+ ]]></description>
+  <category>Events</category>
+  <guid>https://caps-lab-prague.github.io/news/posts/2026-11-comptext-2027/</guid>
+  <pubDate>Thu, 19 Nov 2026 23:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Machine-translated ParlSpeech V2 dataset released</title>
+  <dc:creator>Štěpán Jabůrek</dc:creator>
+  <link>https://caps-lab-prague.github.io/news/posts/2026-10-parlspeech-v2-translated/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>The <strong>Machine-translated ParlSpeech V2 dataset</strong> is now openly available on <a href="https://doi.org/10.7910/DVN/FNJCSB">Harvard Dataverse</a>.</p>
+<p>Compiled by <strong>Štěpán Jabůrek</strong>, <strong>Adam Černý</strong>, <strong>Christian Rauh</strong>, and <strong>Jan Schwalbach</strong>, the release provides full-text English machine translations of <strong>3.5 million parliamentary speeches</strong> across seven countries, building on the ParlSpeech V2 corpora.</p>
+<p>Making these parliamentary debates available in a shared language lowers the barrier to cross-national comparative research on party competition, issue salience, political ideology, and multilingual LLM validation.</p>
+<ul>
+<li><strong>Access the dataset:</strong> <a href="https://doi.org/10.7910/DVN/FNJCSB">doi:10.7910/DVN/FNJCSB</a></li>
+</ul>
+
+
+
+ ]]></description>
+  <category>Data</category>
+  <category>Comparative Politics</category>
+  <guid>https://caps-lab-prague.github.io/news/posts/2026-10-parlspeech-v2-translated/</guid>
+  <pubDate>Wed, 14 Oct 2026 22:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>

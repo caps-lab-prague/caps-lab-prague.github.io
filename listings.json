@@ -1,0 +1,36 @@
+[
+  {
+    "listing": "/team.html",
+    "items": []
+  },
+  {
+    "listing": "/publications-all.html",
+    "items": []
+  },
+  {
+    "listing": "/news/index.html",
+    "items": [
+      "/news/posts/2026-12-launching-caps-lab/index.html",
+      "/news/posts/2026-11-dissoft-grant/index.html",
+      "/news/posts/2026-11-comptext-2027/index.html",
+      "/news/posts/2026-10-parlspeech-v2-translated/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/news/posts/2026-12-launching-caps-lab/index.html",
+      "/news/posts/2026-11-dissoft-grant/index.html",
+      "/news/posts/2026-11-comptext-2027/index.html",
+      "/news/posts/2026-10-parlspeech-v2-translated/index.html"
+    ]
+  },
+  {
+    "listing": "/projects.html",
+    "items": []
+  },
+  {
+    "listing": "/publications.html",
+    "items": []
+  }
+]

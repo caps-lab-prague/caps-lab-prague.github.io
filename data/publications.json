@@ -1,0 +1,77 @@
+[
+  {
+    "id": "tesar2025carbon",
+    "type": "manuscript",
+    "title": "Carbon Neutrality in Media Worldwide: A Transformation of the Climate Change Regime?",
+    "author": [{"family": "Tesař", "given": "Jakub"}, {"family": "Parízek", "given": "Michal"}],
+    "issued": {"date-parts": [[2025]]},
+    "publisher": "SocArXiv",
+    "URL": "https://osf.io/preprints/socarxiv/nmu97_v1"
+  },
+  {
+    "id": "parizek2025less",
+    "type": "article-journal",
+    "title": "Less in the West: The Tangibility of International Organizations and Their Media Visibility around the World",
+    "author": [{"family": "Parízek", "given": "Michal"}],
+    "issued": {"date-parts": [[2025]]},
+    "container-title": "The Review of International Organizations",
+    "volume": "20",
+    "issue": "4",
+    "DOI": "10.1007/s11558-024-09551-6",
+    "keyword": "featured"
+  },
+  {
+    "id": "rauh2024converging",
+    "type": "article-journal",
+    "title": "Converging on Europe? The European Union in Mediatised Debates during the COVID-19 and Ukraine Shocks",
+    "author": [{"family": "Rauh", "given": "Christian"}, {"family": "Parízek", "given": "Michal"}],
+    "issued": {"date-parts": [[2024]]},
+    "container-title": "Journal of European Public Policy",
+    "volume": "31",
+    "issue": "10",
+    "page": "3036-3065",
+    "DOI": "10.1080/13501763.2024.2344849",
+    "keyword": "featured"
+  },
+  {
+    "id": "parizek2024visibility",
+    "type": "dataset",
+    "title": "The Global Media Visibility of States Dataset V1",
+    "author": [{"family": "Parízek", "given": "Michal"}, {"family": "Stauber", "given": "Jakub"}],
+    "issued": {"date-parts": [[2024]]},
+    "publisher": "OSF",
+    "DOI": "10.17605/OSF.IO/2X9R3",
+    "keyword": "featured"
+  },
+  {
+    "id": "parizek2023worldwide",
+    "type": "article-journal",
+    "title": "Worldwide Media Visibility of NATO, the European Union, and the United Nations in Connection to the Russia-Ukraine War",
+    "author": [{"family": "Parízek", "given": "Michal"}],
+    "issued": {"date-parts": [[2023]]},
+    "container-title": "Czech Journal of International Relations",
+    "volume": "58",
+    "issue": "1",
+    "page": "15-44",
+    "DOI": "10.32422/mv-cjir.60"
+  },
+  {
+    "id": "parizek2023west",
+    "type": "report",
+    "title": "The West and Central and Eastern Europe Need to Go South: Emerging Global Blocks and the Russia-Ukraine War",
+    "author": [{"family": "Parízek", "given": "Michal"}],
+    "issued": {"date-parts": [[2023, 3, 4]]},
+    "publisher": "Peace Research Center Prague",
+    "collection-title": "Policy Brief 019"
+  },
+  {
+    "id": "jaburek2026parlspeech",
+    "type": "dataset",
+    "title": "Machine-translated ParlSpeech V2 dataset: Full-text corpora of 3.5 million parliamentary speeches from seven countries translated into English",
+    "author": [{"family": "Jabůrek", "given": "Štěpán"},{"family": "Černý", "given": "Adam"},{"family": "Rauh", "given": "Christian"},{"family": "Schwalbach", "given": "Jan"}],
+    "issued": {"date-parts": [[2026]]},
+    "publisher": "Harvard Dataverse",
+    "DOI": "10.7910/DVN/FNJCSB",
+    "keyword": "featured"
+  }
+]
